@@ -6,4 +6,5 @@
   * [Conversational Agents](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents)
     * [Jonathan](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Jonathan)
     * [Yujie Zhang](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents-_-Yujie-Zhang)
+    * [Travis](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/conversationalAgent-Travis-Zheng)
 
