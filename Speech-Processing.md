@@ -2,15 +2,15 @@
 ## Teams SR: SPEECH Recognition
 
 
-Speech Recognition ReadMe. 
+### Speech Recognition ReadMe. 
 
-Important Links  
+#### Important Links  
 Github: [Link](https://github.com/obscrivn/RHIT-NLP-LAB)  
 Google Folder: [Link](https://drive.google.com/drive/folders/1kaOi9HTnKoO8HY8S8A7LTg9tDs4hDpKK)  
 Technical Documentation: [Link](https://docs.google.com/document/d/1lV7i1_lX822Ona2eNIY6yf8Q3Xuip2iZgBmst-17-0c/edit)  
 Google Colab: [Link](https://colab.research.google.com/drive/1OctPBdn_vWvlqpsooxUemm7qIKczNJP3?usp=sharing)  
 
-Team Members:
+#### Team Members:
 - Zeen Wang @Zeen-Wang
 - Aiko Sherman
 - Esly Cerritos
@@ -23,7 +23,7 @@ Team Members:
 - Isabella Brown
 - Dot Stuhlmiller
 
-Project Lead:
+#### Project Lead:
 - Zeen Wang @wangz30
 
 
