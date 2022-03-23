@@ -1,8 +1,6 @@
 # NLP - Text Preprocessing
-## Hi
-
-
-Speech Recognition ReadMe. 
+## Web Scraping
+<info about web scraping>
 
 ### Links
 - [Planning Doc](https://github.com/obscrivn/RHIT-NLP-LAB/projects/3)
