@@ -8,6 +8,7 @@
     * [Jackson](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Preprocessing---Jackson)
     * [Tony](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Preprocessing---Tony)
     * [Nyomi](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Preprocessing-Nyomi)
+    * [Kayla Martinez](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Kayla-Martinez)
   * [Conversational Agents](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents)
     * [Jonathan](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Jonathan)
     * [Yujie Zhang](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents-_-Yujie-Zhang)
