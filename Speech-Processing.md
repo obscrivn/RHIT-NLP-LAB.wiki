@@ -39,3 +39,22 @@ Step 2: [Notebook](https://github.com/joyjitchatterjee/Text2Speech-Python/blob/m
 Step 3: Upload Notebook to Google Colab  
 Step 4: Provide a sharable link to Google Colab in [TechnicalDocumentation Section](https://docs.google.com/document/d/1lV7i1_lX822Ona2eNIY6yf8Q3Xuip2iZgBmst-17-0c/edit#bookmark=id.fp6ibit1cim4)  
 Step 5: Project Lead assigns each member to study and work on one google colab. 
+
+#### Sprint 2 Technical Documentation and Models
+
+Sprint Meeting (last week work - 5min). 
+Learn Markdown for Github. 
+- Go to Wiki- https://github.com/obscrivn/RHIT-NLP-LAB/wiki
+- Find your page
+- Complete the info (Lead): https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Speech-Processing 
+- Each member create their own page with the [template](https://github.com/devbyray/tech-report-temp/blob/master/201403-projectname-Firstname-Lastname-category.md)<br>Note - you can click raw and then copy and paste
+- Learn how to use Markdown to write in Github
+Review [Chatbot models Models](https://theaisummer.com/text-to-speech/).   
+- Everyone reads the article
+- Lead splits models per person for a deeper study and documentation
+- Everyone should find more information
+- Use Google scholar - type the name of model and select the most recent articles (1 paper per team)
+- Use paper with code - find the most recent one
+- Everyone uses their own WIKI documentation to document the progress
+- Collaboratively Technical documentation is updated
+
