@@ -18,7 +18,7 @@ What I hope to accomplish during this project:
 
 1. 
 
-**Image**
+**Goal:**
 ![Chatbots](https://www.zfort.com/media/cache/blogArticle/images/blog/5ece5dfcccab1_top_10_AI_chatbots.jpg)
 
 
