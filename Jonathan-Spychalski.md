@@ -1,4 +1,4 @@
-# Conversational chatbot
+Informational chatbot
 **Name:** Jonathan Spychalski
 
 **Category:** AI, NLP
