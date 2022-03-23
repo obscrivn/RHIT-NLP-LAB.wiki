@@ -24,7 +24,7 @@ Google Colab: [Link](https://colab.research.google.com/drive/1OctPBdn_vWvlqpsoox
 - [Dot Stuhlmiller](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Dot-Stuhlmiller)
 
 #### Project Lead:
-- Zeen Wang @wangz30
+- [Zeen Wang](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Zeen-Wang) @Zeen-Wang
 
 
 #### Sprint 1 Learning about SP. 
