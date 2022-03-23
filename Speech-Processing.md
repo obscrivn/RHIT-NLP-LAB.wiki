@@ -11,11 +11,11 @@ Technical Documentation: [Link](https://docs.google.com/document/d/1lV7i1_lX822O
 Google Colab: [Link](https://colab.research.google.com/drive/1OctPBdn_vWvlqpsooxUemm7qIKczNJP3?usp=sharing)  
 
 #### Team Members:
-- Zeen Wang @Zeen-Wang
+- [Zeen Wang](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Zeen-Wang) @Zeen-Wang
 - Aiko Sherman
 - Esly Cerritos
 - Dylan Luttrell
-- David Gottlieb
+- [David Gottlieb](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/David-Gottlieb)
 - Zach Humes
 - Stephanie Morehart
 - Isaac Towne
