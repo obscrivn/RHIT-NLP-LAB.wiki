@@ -32,6 +32,8 @@ Project Lead:
 - What are the challenges  
 - What are current models (make a list)  
 Search for code examples for Text to Speech recognition  
+
+
 Step 1. Find the [Example](https://joyjitece.medium.com/utilising-google-colab-to-perform-text-to-speech-conversion-e9964f2e6194)  
 Step 2: [Notebook](https://github.com/joyjitchatterjee/Text2Speech-Python/blob/main/Colab_TTS_Example.ipynb)  
 Step 3: Upload Notebook to Google Colab  
