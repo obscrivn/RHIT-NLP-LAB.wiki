@@ -13,7 +13,7 @@ What I hope to accomplish during this project:
 - How to train models
 
 
-[Datacamp: Chatbots in Python]( https://app.datacamp.com/learn/courses/building-chatbots-in-python)
+[Datacamp: Chatbots in Python]( https://app.datacamp.com/learn/courses/building-chatbots-in-python) \n
 [Datacamp: NLP in Python](https://app.datacamp.com/learn/courses/introduction-to-natural-language-processing-in-python)
 
 1. 
