@@ -6,4 +6,10 @@
 
 ----------------------------------------------------------------------
 
-### Technical Report description
+### Tasks Completed:
+- DataCamp Web Scraping
+- Background NLP reading
+
+### Tasks To Complete:
+- DataCamp Speech Recognition
+- Find TTS/STT Colab notebook or model
