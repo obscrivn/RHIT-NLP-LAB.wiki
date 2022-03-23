@@ -20,8 +20,8 @@ Google Colab: [Link](https://colab.research.google.com/drive/1OctPBdn_vWvlqpsoox
 - Stephanie Morehart
 - Isaac Towne
 - Zeen Wang
-- Isabella Brown
-- Dot Stuhlmiller
+- [Isabella Brown](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Isabella-Brown)
+- [Dot Stuhlmiller](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Dot-Stuhlmiller)
 
 #### Project Lead:
 - Zeen Wang @wangz30
