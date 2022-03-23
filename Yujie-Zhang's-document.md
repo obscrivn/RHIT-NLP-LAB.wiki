@@ -1,7 +1,7 @@
-# Project title
+# Chatbot
 **Name:** Yujie Zhang
 
-**Category:** Frontend or System
+**Category:** N/A
 
 **Date:** March 2022
 
