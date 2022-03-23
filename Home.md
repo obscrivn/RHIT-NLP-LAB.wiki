@@ -1,14 +1,6 @@
-## NLP LAB - Planning
-
 `Last Modified`: 03/23/23
 
-
-
-[Planning Notes](Link)
-
-[Technical Documentation](link)
-
-
+[Lab Google Drive](https://drive.google.com/drive/folders/1iQlyIvE_-oPUymrZCWTSN9U0f5xaMDxt?usp=sharing)
 
 ## Stage 1
 ``Implementation Preparation`` (Week 1-2). Learning github, datacamp skills.
