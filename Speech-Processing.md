@@ -1,3 +1,14 @@
-Resources:
+## Text Processing Team
 
-- Introduction [http://www.iitk.ac.in/LDP/HOWTO/Speech-Recognition-HOWTO/introduction.html](http://www.iitk.ac.in/LDP/HOWTO/Speech-Recognition-HOWTO/introduction.html)
+### Team Members
+
+*
+*
+*
+*
+
+***
+
+### Links
+- [Planning Doc](Link)
+- [Technical Doc](Link)
