@@ -1,4 +1,4 @@
-# Speech Recognition - David Gottlieb
+# Speech Recognition
 
 **Category:** System
 
@@ -7,4 +7,3 @@
 ----------------------------------------------------------------------
 
 ### Technical Report description
-Test
