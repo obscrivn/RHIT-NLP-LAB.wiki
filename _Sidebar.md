@@ -4,7 +4,6 @@
     - [David Gottlieb](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/David-Gottlieb)
     - [Isabella Brown](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Isabella-Brown)
     - [Dot Stuhlmiller](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Dot-Stuhlmiller)
-    * [David Dottlieb](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/David-Gottlieb)
   * [Text Processing](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Processing)
     * [Jackson](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Preprocessing---Jackson)
   * [Conversational Agents](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents)
