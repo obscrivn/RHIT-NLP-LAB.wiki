@@ -2,10 +2,10 @@
 
 ### Team Members
 
-*Yujie Zhang 
-*Travis Zheng
-*Jonathan Spychalski
-*
+* Yujie Zhang 
+* Travis Zheng
+* Jonathan Spychalski
+
 
 ***
 
