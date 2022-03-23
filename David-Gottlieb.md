@@ -1,5 +1,4 @@
-# Speech Recognition
-**Name:** David Gottlieb
+# Speech Recognition - David Gottlieb
 
 **Category:** System
 
