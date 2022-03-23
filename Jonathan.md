@@ -3,10 +3,7 @@
 
 **Category:** AI, NLP
 
-**Date:** March 2022
-
-_Edit this file with a text editor (not Word!)_
-
+**Date:** March 23 2022
 ----------------------------------------------------------------------
 
 ### Objectives
@@ -16,7 +13,7 @@ What I hope to accomplish during this project:
 - list item 3
 
 
-[This is an link](http://assemble.io)
+[Datacamp: Chatbots in Python]( https://app.datacamp.com/learn/courses/building-chatbots-in-python)
 
 1. list item 
 2. list item 
