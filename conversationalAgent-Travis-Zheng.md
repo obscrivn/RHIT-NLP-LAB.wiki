@@ -1,5 +1,5 @@
 # Conversational Agent
-**Name:** Travis and Zheng 
+**Name:** Travis Zheng 
 
 **Date:** March 2022
 
