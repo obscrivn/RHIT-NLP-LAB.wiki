@@ -1,0 +1,1 @@
+[Technical google doc link](https://docs.google.com/document/d/1c-NbzQsXLl-1RGDLcEh69-71ML-8iykLmFYdpytMF7c/edit?usp=sharing)
