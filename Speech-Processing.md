@@ -43,12 +43,14 @@ Step 5: Project Lead assigns each member to study and work on one google colab.
 #### Sprint 2 Technical Documentation and Models
 
 Sprint Meeting (last week work - 5min). 
+
 Learn Markdown for Github. 
 - Go to Wiki- https://github.com/obscrivn/RHIT-NLP-LAB/wiki
 - Find your page
 - Complete the info (Lead): https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Speech-Processing 
 - Each member create their own page with the [template](https://github.com/devbyray/tech-report-temp/blob/master/201403-projectname-Firstname-Lastname-category.md)<br>Note - you can click raw and then copy and paste
 - Learn how to use Markdown to write in Github
+
 Review [Chatbot models Models](https://theaisummer.com/text-to-speech/).   
 - Everyone reads the article
 - Lead splits models per person for a deeper study and documentation
