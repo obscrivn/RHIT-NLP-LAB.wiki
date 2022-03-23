@@ -11,7 +11,7 @@ Technical Documentation: [Link](https://docs.google.com/document/d/1lV7i1_lX822O
 Google Colab: [Link](https://colab.research.google.com/drive/1OctPBdn_vWvlqpsooxUemm7qIKczNJP3?usp=sharing)  
 
 Team Members:
-- Zeen Wang @wangz30
+- Zeen Wang @Zeen-Wang
 - Aiko Sherman
 - Esly Cerritos
 - Dylan Luttrell
