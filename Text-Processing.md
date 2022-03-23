@@ -1,13 +1,8 @@
-## Text Processing Team
+# NLP - Text Preprocessing
+## Hi
 
-### Team Members
 
-*
-*
-*
-*
-
-***
+Speech Recognition ReadMe. 
 
 ### Links
 - [Planning Doc](https://github.com/obscrivn/RHIT-NLP-LAB/projects/3)
