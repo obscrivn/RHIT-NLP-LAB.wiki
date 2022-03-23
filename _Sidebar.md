@@ -6,6 +6,7 @@
     - [Dot Stuhlmiller](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Dot-Stuhlmiller)
   * [Text Processing](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Processing)
     * [Jackson](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Preprocessing---Jackson)
+    * [Tony](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Text-Preprocessing---Tony)
   * [Conversational Agents](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents)
     * [Jonathan](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Jonathan)
     * [Yujie Zhang](https://github.com/obscrivn/RHIT-NLP-LAB/wiki/Conversational-Agents-_-Yujie-Zhang)
