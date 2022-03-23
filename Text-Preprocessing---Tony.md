@@ -1,6 +1,6 @@
-Name: Jonathan Spychalski
+Name: Tony Martin
 
-Category: AI, NLP
+Category: NLP
 
 Date: March 2022
 
