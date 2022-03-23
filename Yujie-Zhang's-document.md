@@ -5,7 +5,6 @@
 
 **Date:** March 2022
 
-_Edit this file with a text editor (not Word!)_
 
 ----------------------------------------------------------------------
 
