@@ -54,9 +54,7 @@ Learn Markdown for Github.
 Review [Chatbot models Models](https://theaisummer.com/text-to-speech/).   
 - Everyone reads the article
 - Lead splits models per person for a deeper study and documentation
-- Everyone should find more information
-- Use Google scholar - type the name of model and select the most recent articles (1 paper per team)
-- Use paper with code - find the most recent one
+- Everyone should find more information <br> Use Google scholar - type the name of model and select the most recent articles (1 paper per team) <br>  Use paper with code - find the most recent one
 - Everyone uses their own WIKI documentation to document the progress
 - Collaboratively Technical documentation is updated
 
