@@ -2,13 +2,13 @@
 
 ### Team Members
 
-*
-*
-*
+*Yujie Zhang 
+*Travis Zheng
+*Jonathan Spychalski
 *
 
 ***
 
 ### Links
-- [Planning Doc](Link)
+- [Planning Doc]()
 - [Technical Doc](Link)
