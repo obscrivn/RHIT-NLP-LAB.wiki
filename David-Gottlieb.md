@@ -21,3 +21,5 @@
 # Code
 
 ### Colab Notebooks:
+
+**WaveNet:** [WaveNet](https://github.com/vincentherrmann/pytorch-wavenet/blob/master/WaveNet_demo.ipynb)
