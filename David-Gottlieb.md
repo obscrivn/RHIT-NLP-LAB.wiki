@@ -3,6 +3,7 @@
 **Date:** Spring Quarter 2022
 
 ----------------------------------------------------------------------
+# Weekly Progress Updates
 
 ### Week 1:
 - General setup
@@ -16,7 +17,6 @@
 - Finding TTS Wavenet code
 
 ----------------------------------------------------------------------
-
 # Code
 
 ### Colab Notebooks:
