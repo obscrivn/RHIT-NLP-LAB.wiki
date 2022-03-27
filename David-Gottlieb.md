@@ -15,7 +15,7 @@
 
 ### Week 3:
 - WaveNet research
-- Finding TTS Wavenet code
+- Finding TTS WaveNet code
 
 ----------------------------------------------------------------------
 # Code
