@@ -1,14 +1,19 @@
 # Speech Recognition
 
-**Category:** System
-
-**Date:** March 2022
+**Date:** Spring Quarter 2022
 
 ----------------------------------------------------------------------
 
-### Tasks To Complete:
-- DataCamp Speech Recognition
-- Find TTS/STT Colab notebook or model
+### Week 1:
+- General setup
+
+### Week 2:
+- DataCamp Web Scraping
+- Background reading for NLP/Speech
+
+### Week 3:
+- WaveNet research
+- Finding TTS Wavenet code
 
 ----------------------------------------------------------------------
 
