@@ -1,6 +1,7 @@
 # Speech Recognition
 
 **Team:** Speech
+
 **Date:** Spring Quarter 2022
 
 ----------------------------------------------------------------------
