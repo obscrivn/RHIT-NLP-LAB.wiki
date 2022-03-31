@@ -17,6 +17,12 @@
 - WaveNet research
 - Finding TTS WaveNet code
 
+### Week 4:
+- Run working Colab code for TTS model
+- Research .wav file feature extraction
+- Look into data cleaning/normalization techniques
+- Research how WaveNet interprets .wav files
+
 ----------------------------------------------------------------------
 # Code
 
