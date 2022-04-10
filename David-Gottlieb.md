@@ -24,6 +24,12 @@
 - Look into data cleaning/normalization techniques
 - Research how WaveNet interprets .wav files
 
+### Week 5 -> Break
+- Gather TTS and STT models
+- Read about FastSpeech2 and Wav2vec2
+- Research .wav file feature extraction
+- Look into data cleaning/normalization techniques
+
 ----------------------------------------------------------------------
 # Code
 
