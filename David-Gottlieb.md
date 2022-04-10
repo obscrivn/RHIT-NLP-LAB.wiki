@@ -35,4 +35,4 @@
 
 ### Colab Notebooks:
 
-**WaveNet:** [WaveNet](https://github.com/vincentherrmann/pytorch-wavenet/blob/master/WaveNet_demo.ipynb)
+**WaveNet:** [WaveNet](https://github.com/obscrivn/RHIT-NLP-LAB/blob/main/Speech/David%20Gottlieb/WaveNet/WaveNet.ipynb)
