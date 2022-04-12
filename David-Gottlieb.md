@@ -35,4 +35,6 @@
 
 ### Colab Notebooks:
 
-**WaveNet:** [WaveNet](https://github.com/obscrivn/RHIT-NLP-LAB/blob/main/Speech/David%20Gottlieb/WaveNet/WaveNet.ipynb)
+**WaveNet:** [Notebook](https://github.com/obscrivn/RHIT-NLP-LAB/blob/main/Speech/David%20Gottlieb/TTS/WaveNet/WaveNet.ipynb)
+**FastSpeech2:** [Notebook](https://github.com/obscrivn/RHIT-NLP-LAB/blob/main/Speech/David%20Gottlieb/TTS/FastSpeech2/FastSpeech2.ipynb)
+**Wav2Vec2:** [Notebook](https://github.com/obscrivn/RHIT-NLP-LAB/blob/main/Speech/David%20Gottlieb/STT/Wav2Vec2/Wav2Vec2.ipynb)
