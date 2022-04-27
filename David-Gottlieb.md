@@ -30,6 +30,10 @@
 - Research .wav file feature extraction
 - Look into data cleaning/normalization techniques
 
+### Week 6
+- Continue to look into cleaning and normalization techniques
+- Look into Bayesian (?) inspired STT
+
 ----------------------------------------------------------------------
 # Code
 
